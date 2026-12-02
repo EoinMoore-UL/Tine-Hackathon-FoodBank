@@ -1,0 +1,6 @@
+color = "orange"
+output = true
+route = "/tenpacksofsugar"
+route_auth = "space"
+route_type = "webpage"
+title = "TenPacksOfSugar prototype"
